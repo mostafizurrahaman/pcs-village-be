@@ -4,8 +4,6 @@ node_modules/
 
 # --- Environment Variables (Crucial for Security) ---
 # This ignores .env files in the root and inside all subfolders
-.env
-.env.*
 !.env.example
 
 # --- Turborepo & Build Outputs ---
@@ -23,7 +21,6 @@ mongod.lock
 
 # --- OS & IDE Files ---
 .DS_Store
-.vscode/
 .idea/
 *.suo
 *.ntvs*
@@ -41,3 +38,4 @@ yarn-error.log*
 # --- Testing ---
 coverage/
 .nyc_output
+config.bat
